@@ -10,6 +10,9 @@ import Use_Effect from './Use_Effect'
 import Gallery_App from './Gallery_App'
 import React_Router_DOM from './React_Router_DOM'
 import Dynamic_Routing from './Dynamic_Routing'
+import Props from './Props'
+import Theme_Context from './Theme_Context'
+import Theme from './Context/Theme'
 
 const App = () => {
   return (
@@ -19,6 +22,8 @@ const App = () => {
 
       <Functions />
       <hr />
+
+      <Props title = "Props in React" description = "Props are used to pass data from parent component to child component." />
 
       <UseState />
       <hr />
@@ -48,6 +53,11 @@ const App = () => {
 
       <Dynamic_Routing />
       <hr />
+
+      <Theme>
+        <Theme_Context />
+      </Theme>
+      
     </div>
 
   )

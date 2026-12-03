@@ -27,7 +27,7 @@ const Dynamic_Routing = () => {
         <Routes>
 
           <Route path="/" element = {<Home />} />
-          <Route path="/about" element = {<About />} />◘
+          <Route path="/about" element = {<About />} />
 
           {/* It shows Dynamic Routing */}
           <Route path="/about/:anything" element = {<Dynamic_Routed_Page />} />

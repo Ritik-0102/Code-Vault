@@ -1,6 +1,7 @@
 .GalleryApp {
     background-color: black;
     color: white;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 .GalleryApp h1{
@@ -18,4 +19,18 @@ img {
     height: 200px;
     width: 250px;
     border-radius: 20px;
+}
+
+.GalleryApp button:active {
+    scale: 0.9;
+}
+
+.loader {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+  width: 100%;
+  font-size: 1.2rem;
 }

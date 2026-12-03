@@ -1,6 +1,7 @@
 /* To Use Tailwind CSS */
 /* @import "tailwindcss"; */
 
+/* this will prevent any errors while using Both kinds of CSS - Normal & tailwind */
 /* Remove the single @import "tailwindcss"; line and use these two instead: */
 @import "tailwindcss/theme";
 @import "tailwindcss/utilities";
