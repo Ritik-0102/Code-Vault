@@ -21,6 +21,7 @@ build/
 *.war
 *.ear
 *.log
+Java/A.java
 
 # --- C / C++ ---
 *.exe
